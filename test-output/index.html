@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-HybridFrameworkSuite" class="navigator-link">
+              <span class="suite-name border-failed">HybridFrameworkSuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-HybridFrameworkSuite" class="navigator-link ">
+                    <span>C:\Users\Admin\programs\oberoihybrid\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-HybridFrameworkSuite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-HybridFrameworkSuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-HybridFrameworkSuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-HybridFrameworkSuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-HybridFrameworkSuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-HybridFrameworkSuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">21 methods, 1 failed,   20 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-HybridFrameworkSuite" class="hide-methods failed suite-HybridFrameworkSuite"> (hide)</a> <!-- hide-methods failed suite-HybridFrameworkSuite -->
+                      <a href="#" panel-name="suite-HybridFrameworkSuite" class="show-methods failed suite-HybridFrameworkSuite"> (show)</a> <!-- show-methods failed suite-HybridFrameworkSuite -->
+                    </span>
+                    <div class="method-list-content failed suite-HybridFrameworkSuite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.CreateAccountTest" class="method navigator-link" hash-for-method="verifyCreateAccount">verifyCreateAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-HybridFrameworkSuite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-HybridFrameworkSuite" class="hide-methods passed suite-HybridFrameworkSuite"> (hide)</a> <!-- hide-methods passed suite-HybridFrameworkSuite -->
+                      <a href="#" panel-name="suite-HybridFrameworkSuite" class="show-methods passed suite-HybridFrameworkSuite"> (show)</a> <!-- show-methods passed suite-HybridFrameworkSuite -->
+                    </span>
+                    <div class="method-list-content passed suite-HybridFrameworkSuite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.AboutUsTest" class="method navigator-link" hash-for-method="verifyAboutOISPageNavigation">verifyAboutOISPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.AboutUsTest" class="method navigator-link" hash-for-method="verifyAccreditationPageNavigation">verifyAccreditationPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.AdmissionsTest" class="method navigator-link" hash-for-method="verifyAdmissionsProcessNavigation">verifyAdmissionsProcessNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.WorkingAtOISTest" class="method navigator-link" hash-for-method="verifyCurrentOpeningsNavigation">verifyCurrentOpeningsNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.LearningTest" class="method navigator-link" hash-for-method="verifyDigitalLiteracyNavigation">verifyDigitalLiteracyNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.AdmissionsTest" class="method navigator-link" hash-for-method="verifyFAQsNavigation">verifyFAQsNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.AboutUsTest" class="method navigator-link" hash-for-method="verifyGoverningBoardPageNavigation">verifyGoverningBoardPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.LearningTest" class="method navigator-link" hash-for-method="verifyIBContinuumNavigation">verifyIBContinuumNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.LearningTest" class="method navigator-link" hash-for-method="verifyIBPYPNavigation">verifyIBPYPNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.AdmissionsTest" class="method navigator-link" hash-for-method="verifyInquireApplyNavigation">verifyInquireApplyNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.OurSchoolTest" class="method navigator-link" hash-for-method="verifyJVLRPageNavigation">verifyJVLRPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.LearningTest" class="method navigator-link" hash-for-method="verifyLibraryNavigation">verifyLibraryNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.LoginTest" class="method navigator-link" hash-for-method="verifyLoginWithValidCredentials">verifyLoginWithValidCredentials</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.OurSchoolTest" class="method navigator-link" hash-for-method="verifyOGCCampusPageNavigation">verifyOGCCampusPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.OurSchoolTest" class="method navigator-link" hash-for-method="verifyOISCommunityPageNavigation">verifyOISCommunityPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.LearningTest" class="method navigator-link" hash-for-method="verifySTEMNavigation">verifySTEMNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.OurSchoolTest" class="method navigator-link" hash-for-method="verifySafeSchoolPageNavigation">verifySafeSchoolPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.AdmissionsTest" class="method navigator-link" hash-for-method="verifySchoolServicesNavigation">verifySchoolServicesNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.AboutUsTest" class="method navigator-link" hash-for-method="verifyVisionMissionPageNavigation">verifyVisionMissionPageNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFrameworkSuite" title="testCases.WorkingAtOISTest" class="method navigator-link" hash-for-method="verifyWorkingInMumbaiNavigation">verifyWorkingInMumbaiNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-HybridFrameworkSuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-HybridFrameworkSuite" class="panel HybridFrameworkSuite">
+          <div class="suite-HybridFrameworkSuite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">testCases.CreateAccountTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCreateAccount">
+                  </a> <!-- verifyCreateAccount -->
+                  <span class="method-name">verifyCreateAccount</span>
+                  <div class="stack-trace">org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a href=&quot;#&quot;&gt;...&lt;/a&gt; is not clickable at point (111, 44). Other element would receive the click: &lt;img alt=&quot;Oberoi International School&quot; data-aspect-ratio=&quot;1.098360655737705&quot; data-image-sizes=&quot;[{%22url%22:%22https://resources.finalsite.net/images/v1659685092/oberoiisorg/yfl7ybzdn3nblfho2eqh/logo-white-sticky.svg%22,%22width%22:183}]&quot; style=&quot;&quot; loading=&quot;lazy&quot; src=&quot;https://resources.finalsite.net/images/v1659685092/oberoiisorg/yfl7ybzdn3nblfho2eqh/logo-white-sticky.svg&quot;&gt;
+  (Session info: chrome=142.0.7444.163)
+Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [349b998336cb2e1af7622f6f2263cb4e, clickElement {id=f.964449B7762CE96C38543CC6E11B6EFA.d.86BF6398678362C677CD846158BDB624.e.76}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56632}, goog:processID: 7548, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56632/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (349b998336cb2e1af7622f6f2263cb4e)] -&gt; xpath: //a[normalize-space()=&apos;Create New Account&apos;]]
+Session ID: 349b998336cb2e1af7622f6f2263cb4e
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:527)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy18.click(Unknown Source)
+	at pages.RegisterPage.openRegistrationPage(RegisterPage.java:43)
+	at testCases.CreateAccountTest.verifyCreateAccount(CreateAccountTest.java:19)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFrameworkSuite-class-failed -->
+          <div class="suite-HybridFrameworkSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.AboutUsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAboutOISPageNavigation">
+                  </a> <!-- verifyAboutOISPageNavigation -->
+                  <span class="method-name">verifyAboutOISPageNavigation</span>
+                  <em>
+(Verify navigation to About OIS page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAccreditationPageNavigation">
+                  </a> <!-- verifyAccreditationPageNavigation -->
+                  <span class="method-name">verifyAccreditationPageNavigation</span>
+                  <em>
+(Verify navigation to Accreditation page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyGoverningBoardPageNavigation">
+                  </a> <!-- verifyGoverningBoardPageNavigation -->
+                  <span class="method-name">verifyGoverningBoardPageNavigation</span>
+                  <em>
+(Verify navigation to Our Governing Board page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyVisionMissionPageNavigation">
+                  </a> <!-- verifyVisionMissionPageNavigation -->
+                  <span class="method-name">verifyVisionMissionPageNavigation</span>
+                  <em>
+(Verify navigation to Vision, Mission and Values page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFrameworkSuite-class-passed -->
+          <div class="suite-HybridFrameworkSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.LearningTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyDigitalLiteracyNavigation">
+                  </a> <!-- verifyDigitalLiteracyNavigation -->
+                  <span class="method-name">verifyDigitalLiteracyNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyIBContinuumNavigation">
+                  </a> <!-- verifyIBContinuumNavigation -->
+                  <span class="method-name">verifyIBContinuumNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyIBPYPNavigation">
+                  </a> <!-- verifyIBPYPNavigation -->
+                  <span class="method-name">verifyIBPYPNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLibraryNavigation">
+                  </a> <!-- verifyLibraryNavigation -->
+                  <span class="method-name">verifyLibraryNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySTEMNavigation">
+                  </a> <!-- verifySTEMNavigation -->
+                  <span class="method-name">verifySTEMNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFrameworkSuite-class-passed -->
+          <div class="suite-HybridFrameworkSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginWithValidCredentials">
+                  </a> <!-- verifyLoginWithValidCredentials -->
+                  <span class="method-name">verifyLoginWithValidCredentials</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFrameworkSuite-class-passed -->
+          <div class="suite-HybridFrameworkSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.OurSchoolTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyJVLRPageNavigation">
+                  </a> <!-- verifyJVLRPageNavigation -->
+                  <span class="method-name">verifyJVLRPageNavigation</span>
+                  <em>
+(Verify navigation to JVLR Campus page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyOGCCampusPageNavigation">
+                  </a> <!-- verifyOGCCampusPageNavigation -->
+                  <span class="method-name">verifyOGCCampusPageNavigation</span>
+                  <em>
+(Verify navigation to OGC Campus page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyOISCommunityPageNavigation">
+                  </a> <!-- verifyOISCommunityPageNavigation -->
+                  <span class="method-name">verifyOISCommunityPageNavigation</span>
+                  <em>
+(Verify navigation to The OIS Community page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySafeSchoolPageNavigation">
+                  </a> <!-- verifySafeSchoolPageNavigation -->
+                  <span class="method-name">verifySafeSchoolPageNavigation</span>
+                  <em>
+(Verify navigation to Safe School page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFrameworkSuite-class-passed -->
+          <div class="suite-HybridFrameworkSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.WorkingAtOISTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCurrentOpeningsNavigation">
+                  </a> <!-- verifyCurrentOpeningsNavigation -->
+                  <span class="method-name">verifyCurrentOpeningsNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyWorkingInMumbaiNavigation">
+                  </a> <!-- verifyWorkingInMumbaiNavigation -->
+                  <span class="method-name">verifyWorkingInMumbaiNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFrameworkSuite-class-passed -->
+          <div class="suite-HybridFrameworkSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testCases.AdmissionsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAdmissionsProcessNavigation">
+                  </a> <!-- verifyAdmissionsProcessNavigation -->
+                  <span class="method-name">verifyAdmissionsProcessNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFAQsNavigation">
+                  </a> <!-- verifyFAQsNavigation -->
+                  <span class="method-name">verifyFAQsNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyInquireApplyNavigation">
+                  </a> <!-- verifyInquireApplyNavigation -->
+                  <span class="method-name">verifyInquireApplyNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySchoolServicesNavigation">
+                  </a> <!-- verifySchoolServicesNavigation -->
+                  <span class="method-name">verifySchoolServicesNavigation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFrameworkSuite-class-passed -->
+        </div> <!-- panel HybridFrameworkSuite -->
+        <div panel-name="test-xml-HybridFrameworkSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Admin\programs\oberoihybrid\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;HybridFrameworkSuite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;utils.ExtentTestNGListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Hybrid Framework Test Execution&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testCases.CreateAccountTest&quot;/&gt;
+      &lt;class name=&quot;testCases.AdmissionsTest&quot;/&gt;
+      &lt;class name=&quot;testCases.LoginTest&quot;/&gt;
+      &lt;class name=&quot;testCases.WorkingAtOISTest&quot;/&gt;
+      &lt;class name=&quot;testCases.LearningTest&quot;/&gt;
+      &lt;class name=&quot;testCases.OurSchoolTest&quot;/&gt;
+      &lt;class name=&quot;testCases.AboutUsTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Hybrid Framework Test Execution --&gt;
+&lt;/suite&gt; &lt;!-- HybridFrameworkSuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-HybridFrameworkSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for HybridFrameworkSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Hybrid Framework Test Execution (7 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-HybridFrameworkSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for HybridFrameworkSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-HybridFrameworkSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for HybridFrameworkSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_HybridFrameworkSuite');
+function tableData_HybridFrameworkSuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(21);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyAccreditationPageNavigation')
+data.setCell(0, 2, 'testCases.AboutUsTest')
+data.setCell(0, 3, 9814);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyLoginWithValidCredentials')
+data.setCell(1, 2, 'testCases.LoginTest')
+data.setCell(1, 3, 7146);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyVisionMissionPageNavigation')
+data.setCell(2, 2, 'testCases.AboutUsTest')
+data.setCell(2, 3, 4555);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyJVLRPageNavigation')
+data.setCell(3, 2, 'testCases.OurSchoolTest')
+data.setCell(3, 3, 4372);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyOISCommunityPageNavigation')
+data.setCell(4, 2, 'testCases.OurSchoolTest')
+data.setCell(4, 3, 3924);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyOGCCampusPageNavigation')
+data.setCell(5, 2, 'testCases.OurSchoolTest')
+data.setCell(5, 3, 3816);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyWorkingInMumbaiNavigation')
+data.setCell(6, 2, 'testCases.WorkingAtOISTest')
+data.setCell(6, 3, 3768);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyIBPYPNavigation')
+data.setCell(7, 2, 'testCases.LearningTest')
+data.setCell(7, 3, 3528);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyDigitalLiteracyNavigation')
+data.setCell(8, 2, 'testCases.LearningTest')
+data.setCell(8, 3, 3479);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyLibraryNavigation')
+data.setCell(9, 2, 'testCases.LearningTest')
+data.setCell(9, 3, 3394);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyIBContinuumNavigation')
+data.setCell(10, 2, 'testCases.LearningTest')
+data.setCell(10, 3, 3378);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifySTEMNavigation')
+data.setCell(11, 2, 'testCases.LearningTest')
+data.setCell(11, 3, 3173);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifyAboutOISPageNavigation')
+data.setCell(12, 2, 'testCases.AboutUsTest')
+data.setCell(12, 3, 3162);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyCreateAccount')
+data.setCell(13, 2, 'testCases.CreateAccountTest')
+data.setCell(13, 3, 3002);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifySchoolServicesNavigation')
+data.setCell(14, 2, 'testCases.AdmissionsTest')
+data.setCell(14, 3, 2987);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifySafeSchoolPageNavigation')
+data.setCell(15, 2, 'testCases.OurSchoolTest')
+data.setCell(15, 3, 2911);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyAdmissionsProcessNavigation')
+data.setCell(16, 2, 'testCases.AdmissionsTest')
+data.setCell(16, 3, 2871);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'verifyGoverningBoardPageNavigation')
+data.setCell(17, 2, 'testCases.AboutUsTest')
+data.setCell(17, 3, 2792);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'verifyInquireApplyNavigation')
+data.setCell(18, 2, 'testCases.AdmissionsTest')
+data.setCell(18, 3, 2792);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyFAQsNavigation')
+data.setCell(19, 2, 'testCases.AdmissionsTest')
+data.setCell(19, 3, 2736);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'verifyCurrentOpeningsNavigation')
+data.setCell(20, 2, 'testCases.WorkingAtOISTest')
+data.setCell(20, 3, 2615);
+window.suiteTableData['HybridFrameworkSuite']= { tableData: data, tableDiv: 'times-div-HybridFrameworkSuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-HybridFrameworkSuite">
+              </div> <!-- times-div-HybridFrameworkSuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-HybridFrameworkSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for HybridFrameworkSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-HybridFrameworkSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-HybridFrameworkSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.CreateAccountTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyCreateAccount</span>
+                <span class="method-start">10046 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">13127 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.AdmissionsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">13721 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpBrowser</span>
+                <span class="method-start">20488 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAdmissionsProcessNavigation</span>
+                <span class="method-start">20501 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDownBrowser</span>
+                <span class="method-start">23380 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">24120 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">24125 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpBrowser</span>
+                <span class="method-start">30409 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyInquireApplyNavigation</span>
+                <span class="method-start">30414 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDownBrowser</span>
+                <span class="method-start">33216 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">34062 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">34069 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpBrowser</span>
+                <span class="method-start">41704 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyFAQsNavigation</span>
+                <span class="method-start">41710 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDownBrowser</span>
+                <span class="method-start">44451 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">45211 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">45214 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUpBrowser</span>
+                <span class="method-start">51989 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySchoolServicesNavigation</span>
+                <span class="method-start">51994 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDownBrowser</span>
+                <span class="method-start">54986 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">55680 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">55683 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyLoginWithValidCredentials</span>
+                <span class="method-start">63907 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">71065 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.WorkingAtOISTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">72060 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">initializeBrowser</span>
+                <span class="method-start">78652 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCurrentOpeningsNavigation</span>
+                <span class="method-start">78659 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">81279 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">82117 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">82123 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">initializeBrowser</span>
+                <span class="method-start">88819 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyWorkingInMumbaiNavigation</span>
+                <span class="method-start">88822 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">92594 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">93287 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.LearningTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">93292 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">initializeBrowser</span>
+                <span class="method-start">100350 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyIBContinuumNavigation</span>
+                <span class="method-start">100364 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">103751 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">103972 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">103980 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">initializeBrowser</span>
+                <span class="method-start">111390 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyIBPYPNavigation</span>
+                <span class="method-start">111398 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">114935 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">115119 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">115122 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">initializeBrowser</span>
+                <span class="method-start">122031 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySTEMNavigation</span>
+                <span class="method-start">122035 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">125216 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">125426 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">125432 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">initializeBrowser</span>
+                <span class="method-start">131956 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyDigitalLiteracyNavigation</span>
+                <span class="method-start">131959 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">135443 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">135573 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">135579 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">initializeBrowser</span>
+                <span class="method-start">142635 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyLibraryNavigation</span>
+                <span class="method-start">142639 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">146041 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">146253 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.OurSchoolTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">146258 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyOGCCampusPageNavigation</span>
+                <span class="method-start">155255 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">159078 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">159751 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyJVLRPageNavigation</span>
+                <span class="method-start">166058 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">170437 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">171130 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySafeSchoolPageNavigation</span>
+                <span class="method-start">177859 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">180777 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">181491 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyOISCommunityPageNavigation</span>
+                <span class="method-start">188509 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">192439 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testCases.AboutUsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">193135 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAboutOISPageNavigation</span>
+                <span class="method-start">201721 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">204888 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">205730 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyVisionMissionPageNavigation</span>
+                <span class="method-start">213791 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">218351 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">218989 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyGoverningBoardPageNavigation</span>
+                <span class="method-start">249142 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">251943 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">252727 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAccreditationPageNavigation</span>
+                <span class="method-start">260602 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">270423 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

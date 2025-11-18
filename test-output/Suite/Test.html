@@ -1,0 +1,185 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>21/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Nov 17 11:39:18 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>246 seconds (246867 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.AdmissionsTest.verifyFAQsNavigation()'><b>verifyFAQsNavigation</b><br>Test class: testCases.AdmissionsTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.AdmissionsTest@3cce57c7</td></tr>
+<tr>
+<td title='testCases.OurSchoolTest.verifyOGCCampusPageNavigation()'><b>verifyOGCCampusPageNavigation</b><br>Test class: testCases.OurSchoolTest<br>Test method: Verify navigation to OGC Campus page</td>
+<td></td>
+<td>2</td>
+<td>testCases.OurSchoolTest@1e13529a</td></tr>
+<tr>
+<td title='testCases.OurSchoolTest.verifySafeSchoolPageNavigation()'><b>verifySafeSchoolPageNavigation</b><br>Test class: testCases.OurSchoolTest<br>Test method: Verify navigation to Safe School page</td>
+<td></td>
+<td>2</td>
+<td>testCases.OurSchoolTest@1e13529a</td></tr>
+<tr>
+<td title='testCases.CreateAccountTest.verifyCreateAccount()'><b>verifyCreateAccount</b><br>Test class: testCases.CreateAccountTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.CreateAccountTest@769a1df5</td></tr>
+<tr>
+<td title='testCases.OurSchoolTest.verifyJVLRPageNavigation()'><b>verifyJVLRPageNavigation</b><br>Test class: testCases.OurSchoolTest<br>Test method: Verify navigation to JVLR Campus page</td>
+<td></td>
+<td>3</td>
+<td>testCases.OurSchoolTest@1e13529a</td></tr>
+<tr>
+<td title='testCases.AdmissionsTest.verifyAdmissionsProcessNavigation()'><b>verifyAdmissionsProcessNavigation</b><br>Test class: testCases.AdmissionsTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.AdmissionsTest@3cce57c7</td></tr>
+<tr>
+<td title='testCases.AdmissionsTest.verifyInquireApplyNavigation()'><b>verifyInquireApplyNavigation</b><br>Test class: testCases.AdmissionsTest</td>
+<td></td>
+<td>6</td>
+<td>testCases.AdmissionsTest@3cce57c7</td></tr>
+<tr>
+<td title='testCases.LearningTest.verifyDigitalLiteracyNavigation()'><b>verifyDigitalLiteracyNavigation</b><br>Test class: testCases.LearningTest</td>
+<td></td>
+<td>2</td>
+<td>testCases.LearningTest@456d6c1e</td></tr>
+<tr>
+<td title='testCases.LoginTest.verifyLoginWithValidCredentials()'><b>verifyLoginWithValidCredentials</b><br>Test class: testCases.LoginTest</td>
+<td></td>
+<td>6</td>
+<td>testCases.LoginTest@64ec96c6</td></tr>
+<tr>
+<td title='testCases.WorkingAtOISTest.verifyWorkingInMumbaiNavigation()'><b>verifyWorkingInMumbaiNavigation</b><br>Test class: testCases.WorkingAtOISTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.WorkingAtOISTest@77659b30</td></tr>
+<tr>
+<td title='testCases.LearningTest.verifyIBPYPNavigation()'><b>verifyIBPYPNavigation</b><br>Test class: testCases.LearningTest</td>
+<td></td>
+<td>2</td>
+<td>testCases.LearningTest@456d6c1e</td></tr>
+<tr>
+<td title='testCases.AboutUsTest.verifyGoverningBoardPageNavigation()'><b>verifyGoverningBoardPageNavigation</b><br>Test class: testCases.AboutUsTest<br>Test method: Verify navigation to Our Governing Board page</td>
+<td></td>
+<td>3</td>
+<td>testCases.AboutUsTest@1ec9bd38</td></tr>
+<tr>
+<td title='testCases.LearningTest.verifySTEMNavigation()'><b>verifySTEMNavigation</b><br>Test class: testCases.LearningTest</td>
+<td></td>
+<td>2</td>
+<td>testCases.LearningTest@456d6c1e</td></tr>
+<tr>
+<td title='testCases.AboutUsTest.verifyAccreditationPageNavigation()'><b>verifyAccreditationPageNavigation</b><br>Test class: testCases.AboutUsTest<br>Test method: Verify navigation to Accreditation page</td>
+<td></td>
+<td>1</td>
+<td>testCases.AboutUsTest@1ec9bd38</td></tr>
+<tr>
+<td title='testCases.AdmissionsTest.verifySchoolServicesNavigation()'><b>verifySchoolServicesNavigation</b><br>Test class: testCases.AdmissionsTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.AdmissionsTest@3cce57c7</td></tr>
+<tr>
+<td title='testCases.WorkingAtOISTest.verifyCurrentOpeningsNavigation()'><b>verifyCurrentOpeningsNavigation</b><br>Test class: testCases.WorkingAtOISTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.WorkingAtOISTest@77659b30</td></tr>
+<tr>
+<td title='testCases.AboutUsTest.verifyAboutOISPageNavigation()'><b>verifyAboutOISPageNavigation</b><br>Test class: testCases.AboutUsTest<br>Test method: Verify navigation to About OIS page</td>
+<td></td>
+<td>2</td>
+<td>testCases.AboutUsTest@1ec9bd38</td></tr>
+<tr>
+<td title='testCases.LearningTest.verifyIBContinuumNavigation()'><b>verifyIBContinuumNavigation</b><br>Test class: testCases.LearningTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.LearningTest@456d6c1e</td></tr>
+<tr>
+<td title='testCases.OurSchoolTest.verifyOISCommunityPageNavigation()'><b>verifyOISCommunityPageNavigation</b><br>Test class: testCases.OurSchoolTest<br>Test method: Verify navigation to The OIS Community page</td>
+<td></td>
+<td>2</td>
+<td>testCases.OurSchoolTest@1e13529a</td></tr>
+<tr>
+<td title='testCases.LearningTest.verifyLibraryNavigation()'><b>verifyLibraryNavigation</b><br>Test class: testCases.LearningTest</td>
+<td></td>
+<td>2</td>
+<td>testCases.LearningTest@456d6c1e</td></tr>
+<tr>
+<td title='testCases.AboutUsTest.verifyVisionMissionPageNavigation()'><b>verifyVisionMissionPageNavigation</b><br>Test class: testCases.AboutUsTest<br>Test method: Verify navigation to Vision, Mission and Values page</td>
+<td></td>
+<td>2</td>
+<td>testCases.AboutUsTest@1ec9bd38</td></tr>
+</table><p>
+</body>
+</html>

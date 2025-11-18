@@ -1,0 +1,1 @@
+{"uuid":"7365200e-348d-4a43-b3aa-84da6107cbac","name":"base.BaseClass.setUp","children":["7be5be6b-24d9-488f-a659-5e5f7ac62bfa"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1763115456534,"stop":1763115462568}],"afters":[],"start":1763115456534,"stop":1763115462568}

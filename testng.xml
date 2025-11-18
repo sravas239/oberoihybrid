@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="HybridFrameworkSuite">
+
+    <listeners>
+    <listener class-name="utils.ExtentTestNGListener"/>
+    </listeners>
+    
+    <!-- ================== All Test Classes ================== -->
+    <test name="Hybrid Framework Test Execution" thread-count="5">
+
+        <classes>
+            <class name="testCases.CreateAccountTest"/>
+            <class name="testCases.AdmissionsTest"/>
+            <class name="testCases.LoginTest"/>
+            <class name="testCases.WorkingAtOISTest"/>
+            <class name="testCases.LearningTest"/>
+            <class name="testCases.OurSchoolTest"/>
+            <class name="testCases.AboutUsTest"/>
+        </classes>
+
+    </test>
+
+</suite>
